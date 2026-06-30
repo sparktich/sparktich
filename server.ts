@@ -264,13 +264,13 @@ app.post('/api/portal/login', (req, res) => {
           creditLimit: 50000,
           balance: 12450,
           orders: [
-            { id: 'ORD-9910', date: '2026-06-25', total: 4200, status: 'Processing', items: [{ productName: 'Royale Luxury Emulsion (20L)', qty: 10, total: 3700 }, { productName: 'Premium Interior Primer (20L)', qty: 2, total: 500 }] },
-            { id: 'ORD-9844', date: '2026-05-14', total: 8900, status: 'Delivered', items: [{ productName: 'WeatherGuard Max (20L)', qty: 20, total: 8900 }] }
+            { id: 'ORD-9910', date: '2026-06-25', total: 4200, status: 'Processing', items: [{ productName: 'Royale Silk Plastic Emulsion (16L)', qty: 10, total: 3700 }, { productName: 'Premium Interior Primer Sealer (16L)', qty: 2, total: 500 }] },
+            { id: 'ORD-9844', date: '2026-05-14', total: 8900, status: 'Delivered', items: [{ productName: 'Weather Shield Protection (16L)', qty: 20, total: 8900 }] }
           ],
           inventory: [
-            { productName: 'Sparco Royale Luxury Emulsion (4L)', stock: 45, minStock: 20 },
-            { productName: 'Sparco WeatherGuard Max (20L)', stock: 8, minStock: 15 },
-            { productName: 'Sparco AquaShield Membrane (20L)', stock: 12, minStock: 10 },
+            { productName: 'Sparco Royale Silk Plastic Emulsion (4L)', stock: 45, minStock: 20 },
+            { productName: 'Sparco Weather Shield Protection (16L)', stock: 8, minStock: 15 },
+            { productName: 'Sparco AquaShield Elastomeric Waterproofing (16L)', stock: 12, minStock: 10 },
             { productName: 'Sparco Acrylic Wall Putty (20kg)', stock: 60, minStock: 30 }
           ]
         }
@@ -287,10 +287,10 @@ app.post('/api/portal/login', (req, res) => {
           name: 'Sarah Peterson',
           email: username,
           phone: '+1 (415) 555-0822',
-          wishlist: ['sparco-royale-luxury', 'sparco-waterproof-seal'],
+          wishlist: ['sparco-royale-luxury', 'sparco-aquashield-rubber'],
           savedColors: ['#0A3D91', '#F9F6F0', '#1B5E20'],
           orders: [
-            { id: 'ORD-4022', date: '2026-06-12', total: 367.5, status: 'Delivered', items: [{ productName: 'Royale Luxury Emulsion (4L)', qty: 4, total: 296 }, { productName: 'AquaShield SRI (4L)', qty: 1, total: 71.5 }] }
+            { id: 'ORD-4022', date: '2026-06-12', total: 367.5, status: 'Delivered', items: [{ productName: 'Royale Silk Plastic Emulsion (4L)', qty: 4, total: 296 }, { productName: 'AquaShield Elastomeric Waterproofing (4L)', qty: 1, total: 71.5 }] }
           ]
         }
       });

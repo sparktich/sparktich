@@ -27,14 +27,14 @@ export default function App() {
   const [selectedProductId, setSelectedProductId] = useState<string | null>(null);
 
   // Global Wishlist & Saved Colors state
-  const [wishlist, setWishlist] = useState<string[]>(['sparco-royale-luxury', 'sparco-waterproof-rubber']);
-  const [savedColors, setSavedColors] = useState<string[]>(['#0F4C81', '#F5DF4D']);
+  const [wishlist, setWishlist] = useState<string[]>(['sparco-royale-luxury', 'sparco-all-rounder']);
+  const [savedColors, setSavedColors] = useState<string[]>(['#0A3D91', '#FF7A00']);
 
   // Quote Modal state
   const [isQuoteModalOpen, setIsQuoteModalOpen] = useState(false);
   const [quoteName, setQuoteName] = useState('');
   const [quoteEmail, setQuoteEmail] = useState('');
-  const [quoteProduct, setQuoteProduct] = useState('Sparco Royale Luxury Emulsion');
+  const [quoteProduct, setQuoteProduct] = useState('Sparco Royale Silk Plastic Emulsion');
   const [quoteSqft, setQuoteSqft] = useState('1000');
   const [quoteSubmitted, setQuoteSubmitted] = useState(false);
 
@@ -272,11 +272,12 @@ export default function App() {
                         onChange={(e) => setQuoteProduct(e.target.value)}
                         className="w-full bg-gray-50 border border-gray-200 rounded-xl px-2.5 py-2.5 text-xs focus:bg-white focus:outline-none"
                       >
-                        <option value="Sparco Royale Luxury Emulsion">Royale Luxury Emulsion</option>
-                        <option value="Sparco WeatherGuard Max">WeatherGuard Max Protection</option>
-                        <option value="Sparco PolyShield Epoxy Floor System">PolyShield Epoxy Floor</option>
-                        <option value="Sparco AquaShield Elastomeric Waterproofing">AquaShield Waterproofing</option>
-                        <option value="Sparco WoodGlow Polyurethane Varnish">WoodGlow Varnish</option>
+                        <option value="Sparco All Rounder Matt Emulsion">All Rounder Matt Emulsion</option>
+                        <option value="Sparco Weather Shield Protection">Weather Shield Protection</option>
+                        <option value="Sparco Royale Silk Plastic Emulsion">Royale Silk Plastic Emulsion</option>
+                        <option value="Sparco Super Gloss Synthetic Enamel">Super Gloss Synthetic Enamel</option>
+                        <option value="Sparco AquaShield Elastomeric Waterproofing">AquaShield Elastomeric Waterproofing</option>
+                        <option value="Sparco PolyShield Industrial Floor Epoxy">PolyShield Industrial Floor Epoxy</option>
                       </select>
                     </div>
                     <div>

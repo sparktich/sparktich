@@ -140,19 +140,19 @@ export default function Footer({ onNavigate }: FooterProps) {
               <div className="flex items-start space-x-2.5">
                 <MapPin className="w-4 h-4 text-[#FF7A00] shrink-0 mt-0.5" />
                 <span>
-                  <strong>HQ:</strong> 100 Corporate Drive, Suite 400, Warren, NJ 07059
+                  <strong>HQ:</strong> 28-KM Main Ferozepur Road, Kahna Nau, Lahore, Pakistan
                 </span>
               </div>
               <div className="flex items-start space-x-2.5">
                 <MapPin className="w-4 h-4 text-[#42A5F5] shrink-0 mt-0.5" />
                 <span>
-                  <strong>Factory:</strong> Paint Valley Complex, Plant #12, Houston, TX 77011
+                  <strong>Factory:</strong> Main Manufacturing Complex, 28-KM Ferozepur Road, Lahore, Pakistan
                 </span>
               </div>
               <div className="flex items-center space-x-2.5">
                 <Phone className="w-4 h-4 text-green-400 shrink-0" />
                 <span>
-                  <strong>Support hotline:</strong> +1 (800) 555-PAINTS (724-687)
+                  <strong>Helpline:</strong> +92 (42) 35271811-13
                 </span>
               </div>
             </div>

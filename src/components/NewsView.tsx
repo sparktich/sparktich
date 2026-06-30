@@ -10,6 +10,7 @@ import { BlogPost } from '../types';
 
 export default function NewsView() {
   const [selectedPostId, setSelectedPostId] = useState<string | null>(null);
+  const [copied, setCopied] = useState(false);
 
   const activePost = blogPostsList.find(p => p.id === selectedPostId) || null;
 
@@ -66,13 +67,28 @@ export default function NewsView() {
           
           <div className="pt-6 border-t border-gray-50 flex justify-between items-center text-xs text-slate-400">
             <span>Author Signature: <strong>{activePost.author}</strong>, Sparco Technical Relations</span>
-            <button 
-              onClick={() => alert('Corporate share URL copied to clipboard.')}
-              className="flex items-center space-x-1.5 text-[#0A3D91] hover:underline font-bold"
-            >
-              <Share2 className="w-4 h-4" />
-              <span>Share Article</span>
-            </button>
+            <div className="relative">
+              {copied && (
+                <span className="absolute -top-8 right-0 bg-slate-900 text-white text-[10px] py-1 px-2.5 rounded-md animate-in fade-in slide-in-from-bottom-2 duration-200">
+                  Link Copied!
+                </span>
+              )}
+              <button 
+                onClick={() => {
+                  try {
+                    navigator.clipboard.writeText(window.location.href);
+                  } catch (e) {
+                    // Fallback
+                  }
+                  setCopied(true);
+                  setTimeout(() => setCopied(false), 2000);
+                }}
+                className="flex items-center space-x-1.5 text-[#0A3D91] hover:underline font-bold cursor-pointer"
+              >
+                <Share2 className="w-4 h-4" />
+                <span>Share Article</span>
+              </button>
+            </div>
           </div>
         </div>
 

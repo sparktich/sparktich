@@ -7,179 +7,250 @@ import { Product, ColorShade, Dealer, BlogPost, ProjectCase, JobOpening } from '
 
 export const productsList: Product[] = [
   {
-    id: 'sparco-royale-luxury',
-    name: 'Sparco Royale Luxury Emulsion',
+    id: 'sparco-all-rounder',
+    name: 'Sparco All Rounder Matt Emulsion',
     category: 'Interior Paints',
-    tagline: 'High-definition glow for royal walls',
-    description: 'Our flagship interior luxury paint with active stain repellent, anti-bacterial protection, and high-sheen luxurious finish. It creates a rich, smooth glaze that is highly washable and retains color purity over decades.',
+    tagline: 'Pakistan\'s favorite multi-surface wall finish',
+    description: 'Sparco All Rounder is a premium quality, highly durable, water-based emulsion paint suitable for all interior plaster, concrete, brickwork, and gypsum wallboards. Dries to an elegant flat matt finish that hides surface imperfections beautifully while offering superb stain washability.',
     features: [
-      'Active Teflon® Surface Protector for superior washability',
-      'Anti-fungal and antibacterial shield',
-      'Ultra-low VOC and virtually odorless',
-      'Excellent flow and self-leveling properties'
+      'Superior coverage & opacity to hide surface defects',
+      'High scrub resistance with long-lasting color retention',
+      'Velvety smooth flat matt texture',
+      'Breathable, lead-free, and low-VOC paint film'
     ],
     benefits: [
-      'Stains swipe off effortlessly with water and soap',
-      'Keeps your indoor air clean and healthy',
-      'Provides a high-sheen luxury velvet touch',
-      'Outstanding durability of up to 12 years'
+      'Masks plaster cracks and wall waviness perfectly',
+      'Highly washable with a soft damp sponge and soapy water',
+      'Environmentally friendly formulation for safe indoor spaces',
+      'High-yield economical coverage minimizes project cost'
     ],
     applications: [
       'Living Rooms',
-      'Master Bedrooms',
-      'Executive Offices',
-      'Luxury Dining Areas'
+      'High-Traffic Corridors',
+      'School Classrooms',
+      'Commercial Offices',
+      'Dining Areas'
     ],
-    surfacePrep: 'Ensure the surface is dry, clean, and free of efflorescence. Fill cracks using Sparco Acrylic Putty. Apply one coat of Sparco Interior Primer before painting.',
+    surfacePrep: 'Ensure the surface is fully cured, clean, dry, and free of efflorescence. Fill cracks and plaster waves with Sparco Acrylic Wall Putty. Apply one coat of Sparco Interior Sealer before applying 2-3 coats of Sparco All Rounder.',
+    coverage: '135-150 sq.ft per litre for 2 coats',
+    dryingTime: 'Touch dry in 30 mins; recoat after 3-4 hours',
+    sizes: ['1L', '4L', '16L'],
+    colors: ['#F9F6F0 (Alabaster White)', '#F1E9D2 (Warm Cream)', '#DFD3C3 (Soft Beige)', '#E3F2FD (Sky Breeze)', '#FFF3E0 (Cream Souffle)'],
+    recommendedPrimer: 'Sparco Acrylic Wall Sealer / Primer',
+    tdsUrl: '/downloads/TDS_All_Rounder.pdf',
+    sdsUrl: '/downloads/SDS_All_Rounder.pdf',
+    imageUrl: 'https://images.unsplash.com/photo-1589939705384-5185137a7f0f?auto=format&fit=crop&w=600&q=80',
+    pricePerLiter: 12.5
+  },
+  {
+    id: 'sparco-weather-shield',
+    name: 'Sparco Weather Shield Protection',
+    category: 'Exterior Paints',
+    tagline: 'Advanced silicone-acrylic protection for extreme climates',
+    description: 'Our ultimate exterior defense paint, formulated with premium cross-linking acrylic silicone polymers and UV-blocking pigments. Rebuffs extreme summer temperatures and intense heat, resisting chalking, peeling, and monsoon dampness while remaining self-cleaning against urban soot and dust.',
+    features: [
+      'UV-resistant color-lock tech prevents fading',
+      'Micro-crack bridging elastomeric flexibility up to 1.5mm',
+      'Excellent water repellency prevents structural dampness',
+      'Dirt pick-up resistance (DPUR) keeping exterior walls clean'
+    ],
+    benefits: [
+      'Stops moisture ingress and exterior facade peeling',
+      'Keeps your outer walls looking freshly painted for over 8 years',
+      'Fights off persistent algae, moss, and mildew growth',
+      'Reflects hot solar radiation to reduce indoor building temperature'
+    ],
+    applications: [
+      'Residential Exterior Facades',
+      'Commercial Plazas & High-Rises',
+      'Boundary Walls',
+      'Coastal Structures'
+    ],
+    surfacePrep: 'Thoroughly wash the wall to remove moss, dirt, and loose material. Seal external structural cracks with Sparco Exterior Putty. Apply 1 coat of Sparco Exterior Sealer, then apply 2-3 coats of Sparco Weather Shield.',
+    coverage: '60-75 sq.ft per litre for 2 coats',
+    dryingTime: 'Touch dry in 45 mins; recoat after 4-5 hours',
+    sizes: ['4L', '16L'],
+    colors: ['#ECEFF1 (Slate Cloud)', '#EFEBE9 (Stone Cream)', '#CFD8DC (Slate Ash)', '#FFF8E1 (Sahara Gold)'],
+    recommendedPrimer: 'Sparco Premium Exterior Primer Sealer',
+    tdsUrl: '/downloads/TDS_Weather_Shield.pdf',
+    sdsUrl: '/downloads/SDS_Weather_Shield.pdf',
+    imageUrl: 'https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?auto=format&fit=crop&w=600&q=80',
+    pricePerLiter: 18.0
+  },
+  {
+    id: 'sparco-royale-luxury',
+    name: 'Sparco Royale Silk Plastic Emulsion',
+    category: 'Interior Paints',
+    tagline: 'Premium high-washability silk-smooth finish',
+    description: 'Our premier interior topcoat that delivers a highly washable, velvet-smooth semi-sheen finish. Formulated with high-grade vinyl-acrylic resins and high-grade titanium dioxide to give maximum opacity, light reflectance, and premium elegant feel.',
+    features: [
+      'Teflon® Stain Barrier for supreme scrub washability',
+      'Velvety silk semi-sheen finish',
+      'Anti-bacterial and anti-fungal hygiene guard',
+      'Zero-VOC eco-certified formula'
+    ],
+    benefits: [
+      'Crayon, food, and juice stains wash off effortlessly',
+      'Provides a bright, luxury reflective light glow',
+      'Excellent indoor air quality with virtually zero smell',
+      'Outstanding lifespan of up to 12 years'
+    ],
+    applications: [
+      'Luxury Living Rooms',
+      'Master Bedrooms',
+      'Hotel Guest Rooms',
+      'Executive Boardrooms'
+    ],
+    surfacePrep: 'Sand down plaster. Apply 1 coat of Sparco Interior Primer, fill voids using Sparco Acrylic Putty, then apply 2-3 coats of Sparco Royale Silk Emulsion.',
     coverage: '140-160 sq.ft per litre for 2 coats',
-    dryingTime: 'Touch dry in 30 mins; recoat after 4 hours',
-    sizes: ['1L', '4L', '10L', '20L'],
-    colors: ['#F9F6F0 (Alabaster White)', '#F1E9D2 (Warm Cream)', '#DFD3C3 (Soft Beige)', '#E0ECF8 (Sky Breeze)', '#F5E1FD (Blossom Pink)'],
-    recommendedPrimer: 'Sparco Acrylic Interior Primer',
+    dryingTime: 'Touch dry in 20-30 mins; recoat after 4 hours',
+    sizes: ['1L', '4L', '16L'],
+    colors: ['#F9F6F0 (Alabaster White)', '#FCE4EC (Baby Cotton)', '#E0F2F1 (Mint Breeze)', '#F3E5F5 (Lilac Whisper)', '#FFF3E0 (Cream Souffle)'],
+    recommendedPrimer: 'Sparco Acrylic Interior Primer Sealer',
     tdsUrl: '/downloads/TDS_Royale_Luxury.pdf',
     sdsUrl: '/downloads/SDS_Royale_Luxury.pdf',
-    imageUrl: 'https://images.unsplash.com/photo-1562259949-e8e7689d7828?auto=format&fit=crop&w=600&q=80',
-    pricePerLiter: 18.5
+    imageUrl: 'https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=600&q=80',
+    pricePerLiter: 16.5
   },
   {
-    id: 'sparco-weatherguard-max',
-    name: 'Sparco WeatherGuard Max',
-    category: 'Exterior Paints',
-    tagline: 'Armor shielding against tropical elements',
-    description: 'An advanced exterior protective coating engineered with cross-linking polyurethane acrylic technology. It forms a resilient breathable barrier that resists heavy rain, scorching UV radiation, and high coastal humidity.',
+    id: 'sparco-synthetic-enamel',
+    name: 'Sparco Super Gloss Synthetic Enamel',
+    category: 'Wood Finishes',
+    tagline: 'Mirror-like high gloss protection for wood & metal',
+    description: 'A premium alkyd-resin based oil paint offering exceptional weather resistance, high gloss retention, and high impact protection. It forms a tough, flexible film that adheres perfectly to interior and exterior timber, mild steel, and wrought iron structures.',
     features: [
-      'Advanced UV cross-linking technology for color locking',
-      'Dirt pick-up resistance (DPUR) keeping walls brand new',
-      'Crack-bridging elastomeric behavior up to 2mm',
-      'Algae and moss inhibitor'
+      'High-gloss mirror reflective topcoat',
+      'Outstanding scratch and impact resistance',
+      'Rust-preventative film structure',
+      'Excellent flow and leveling for smooth application'
     ],
     benefits: [
-      'Prevents water seepage and structural dampness',
-      'Maintains clean facades with self-cleaning properties',
-      'Resists peeling, chalking, and blistering',
-      'Backed by a 10-year absolute warranty'
+      'Extremely easy to clean and wipe down',
+      'Stops rust from compromising steel gates and window grilles',
+      'Withstands heavy environmental wear without peeling',
+      'Brilliant long-lasting shine that does not turn yellow'
     ],
     applications: [
-      'Building Facades',
-      'Coastal Bungalows',
-      'High-Rise Exteriors',
-      'Boundary Walls'
+      'Main Wood/Metal Gates',
+      'Wooden Doors & Frames',
+      'Wrought Iron Railings',
+      'Kitchen Cabinets & Furniture'
     ],
-    surfacePrep: 'Remove loose plaster, moss, or algae using high-pressure washing. Fill cracks with Sparco Outdoor Crack Filler. Apply one coat of Sparco Exterior Primer.',
-    coverage: '55-65 sq.ft per litre for 2 coats',
-    dryingTime: 'Touch dry in 45 mins; recoat after 5 hours',
-    sizes: ['4L', '10L', '20L'],
-    colors: ['#ECEFF1 (Cool Gray)', '#EFEBE9 (Stone Cream)', '#CFD8DC (Slate Ash)', '#FFF8E1 (Sahara Gold)'],
-    recommendedPrimer: 'Sparco Premium Exterior Primer',
-    tdsUrl: '/downloads/TDS_WeatherGuard_Max.pdf',
-    sdsUrl: '/downloads/SDS_WeatherGuard_Max.pdf',
+    surfacePrep: 'Ensure substrate is dry and completely free of rust or grease. Apply Red Oxide Primer on iron, or Sparco Wood Sanding Sealer on wood. Apply 2 coats of Synthetic Enamel.',
+    coverage: '110-130 sq.ft per litre per coat',
+    dryingTime: 'Touch dry in 4-6 hours; hard dry in 16 hours',
+    sizes: ['0.9L', '3.6L'],
+    colors: ['#00000000 (Pure White Gloss)', '#3E2723 (Deep Rosewood Gloss)', '#1565C0 (Signal Royal Blue)', '#2E7D32 (Safety Forest Green)'],
+    recommendedPrimer: 'Sparco Red Oxide Primer / Wood Sanding Sealer',
+    tdsUrl: '/downloads/TDS_Synthetic_Enamel.pdf',
+    sdsUrl: '/downloads/SDS_Synthetic_Enamel.pdf',
     imageUrl: 'https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=600&q=80',
-    pricePerLiter: 22.0
+    pricePerLiter: 14.5
   },
   {
-    id: 'sparco-epoxy-shield',
-    name: 'Sparco PolyShield Epoxy Floor System',
-    category: 'Floor Coatings',
-    tagline: 'Heavy-duty industrial grade resin armor',
-    description: 'A two-component, solvent-free epoxy coating engineered for areas requiring extreme impact, abrasion, and chemical resistance. Ideal for concrete floors subjected to forklift traffic and chemical exposure.',
+    id: 'sparco-wall-putty',
+    name: 'Sparco Acrylic Wall Putty',
+    category: 'Interior Paints',
+    tagline: 'Perfect smoothness for professional topcoat adhesion',
+    description: 'A premium ready-to-use acrylic-based filler specially formulated for interior surface leveling, filling plaster cracks, joints, and pinholes. It offers outstanding binding strength, easy sandability, and provides an ultra-smooth, high-absorbency canvas for emulsions.',
     features: [
-      '100% solids, high-build solvent-free formula',
-      'Extreme chemical resistance to oils, solvents, and acids',
-      'High-gloss, seamless, slip-resistant finish options',
-      'Excellent adhesion to properly prepared concrete'
+      'Superb filling and crack-covering capacity',
+      'Excellent raw adhesion to concrete and gypsum',
+      'Ultra-easy sanding profile',
+      'Fast-drying and shrink-resistant'
     ],
     benefits: [
-      'Withstands high forklift and heavy vehicular traffic',
-      'Seamless surface prevents bacterial accumulation',
-      'Easy to wash, clean, and maintain',
-      'Safe for food-grade environments (HACCP compliant)'
+      'Reduces the consumption of expensive topcoat paint',
+      'Eliminates surface waves and masonry texture lines',
+      'Dries hard and does not chalk or peel',
+      'Perfect basis for achieving premium flat finishes'
     ],
     applications: [
-      'Manufacturing Warehouses',
-      'Automotive Garages',
-      'Pharmaceutical Labs',
-      'Food Processing Plants'
+      'New Plaster Walls',
+      'Ceiling Board Joint Filling',
+      'Repairing Minor Dents and Cracks',
+      'Commercial Pre-Paint Undercoating'
     ],
-    surfacePrep: 'Acid etch or diamond-grind concrete to a profile of CSP 2-3. Concrete must be fully cured (min 28 days) with moisture content < 4%. Apply Sparco Epoxy Primer.',
-    coverage: '80-100 sq.ft per gallon (3.78L) at 15-20 mils dry film thickness',
-    dryingTime: 'Foot traffic in 24 hours; full mechanical cure in 7 days',
+    surfacePrep: 'Clean surface of dust and grease. Apply 1 coat of Sparco Primer before Putty. Putty is applied with a trowel or putty knife in 2-3 thin cross-passes. Let dry 4 hours before sanding.',
+    coverage: '20-25 sq.ft per kg for a standard 2-coat build',
+    dryingTime: 'Touch dry in 30 mins; ready to sand after 4 hours',
+    sizes: ['5kg', '20kg'],
+    colors: ['#FFFFFF (Pure White)'],
+    recommendedPrimer: 'Sparco Acrylic Wall Sealer',
+    tdsUrl: '/downloads/TDS_Wall_Putty.pdf',
+    sdsUrl: '/downloads/SDS_Wall_Putty.pdf',
+    imageUrl: 'https://images.unsplash.com/photo-1562259949-e8e7689d7828?auto=format&fit=crop&w=600&q=80',
+    pricePerLiter: 4.5
+  },
+  {
+    id: 'sparco-aquashield-rubber',
+    name: 'Sparco AquaShield Elastomeric Waterproofing',
+    category: 'Waterproofing',
+    tagline: '400% stretch seamless liquid rubber waterproofing',
+    description: 'A state-of-the-art synthetic rubber waterproofing coating engineered with high elastomeric acrylics. It seals flat roofs, terraces, basements, and wet room floor areas against heavy rainwater ponding and seepage, flexing with thermal shifts.',
+    features: [
+      'Stretches up to 400% without cracking',
+      'Forms a completely continuous, joint-free rubber sheet',
+      'High solar reflectance (SRI > 105) lowers building heat',
+      'Strongly repels mold and dampness'
+    ],
+    benefits: [
+      'Stops wall and ceiling seepage immediately',
+      'Cuts down air conditioning energy costs',
+      'Bridges hairline concrete cracks and moves with building settlement',
+      'Safe, non-toxic, and simple cold brush application'
+    ],
+    applications: [
+      'Flat RCC Roofs & Terraces',
+      'Basement Retaining Walls',
+      'Bathroom and Kitchen Wet Floors',
+      'Roof Gutters & Water Storage Basins'
+    ],
+    surfacePrep: 'Remove loose mortar, grease, and gravel. Seal major cracks using Sparco PU sealant. Prime with 1 diluted coat (1 part water, 1 part paint) followed by 2 neat cross-coats.',
+    coverage: '12-15 sq.ft per litre for full 3-coat build',
+    dryingTime: 'Touch dry in 1.5 hours; allow 6-8 hours between coats',
+    sizes: ['4L', '16L'],
+    colors: ['#FFFFFF (Titanium White)', '#B0BEC5 (Cool Slate Gray)'],
+    recommendedPrimer: 'Self-priming (diluted 1:1 with clean water)',
+    tdsUrl: '/downloads/TDS_AquaShield.pdf',
+    sdsUrl: '/downloads/SDS_AquaShield.pdf',
+    imageUrl: 'https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=600&q=80',
+    pricePerLiter: 21.0
+  },
+  {
+    id: 'sparco-epoxy-floor',
+    name: 'Sparco PolyShield Industrial Floor Epoxy',
+    category: 'Floor Coatings',
+    tagline: 'High-durability solvent-free epoxy floor armor',
+    description: 'A premium two-component industrial resin coating designed for heavy vehicular loading, aggressive chemical spillage, and high-wear abrasion. Provides a glossy, seamless, food-grade sanitary surface.',
+    features: [
+      '100% solids, high-build solvent-free chemistry',
+      'Seamless layout blocks dirt and fluid penetration',
+      'Absolute resistance to oils, hydraulic fluids, and mild acids',
+      'Provides a high-gloss safety slip-resistant finish'
+    ],
+    benefits: [
+      'Resists intense forklift and delivery truck wheel traffic',
+      'Extremely easy to wash, sanitize, and sterilize',
+      'Blocks dust generation from underlying concrete decay',
+      'Meets strict international HACCP food-grade safety standards'
+    ],
+    applications: [
+      'Factory Production Floors',
+      'Logistics Warehouses & Depots',
+      'Chemical & Pharmaceutical Laboratories',
+      'Commercial Parking Garages'
+    ],
+    surfacePrep: 'Diamond-grind concrete to a profile of CSP 2-3. Concrete moisture must be < 4%. Apply Sparco Epoxy Penetrating Primer, followed by 2 coats of PolyShield.',
+    coverage: '75-90 sq.ft per litre for standard build',
+    dryingTime: 'Light foot traffic in 24 hours; full heavy vehicular cure in 7 days',
     sizes: ['5L Kit', '20L Kit'],
-    colors: ['#78909C (Industrial Gray)', '#37474F (Steel Charcoal)', '#1565C0 (Safety Blue)', '#2E7D32 (Safety Green)'],
+    colors: ['#78909C (Industrial Slate Gray)', '#2E7D32 (Safety Forest Green)', '#1565C0 (Safety Blue)'],
     recommendedPrimer: 'Sparco Epoxy Penetrating Primer',
     tdsUrl: '/downloads/TDS_Epoxy_Floor.pdf',
     sdsUrl: '/downloads/SDS_Epoxy_Floor.pdf',
     imageUrl: 'https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=600&q=80',
-    pricePerLiter: 29.5
-  },
-  {
-    id: 'sparco-wood-varnish-premium',
-    name: 'Sparco WoodGlow Polyurethane Varnish',
-    category: 'Wood Finishes',
-    tagline: 'Highlighting nature\'s premium wood grain',
-    description: 'A single-component, fast-drying polyurethane varnish that highlights the natural beauty of wood while offering excellent scratch, water, and heat resistance. Suitable for both softwoods and hardwoods.',
-    features: [
-      'Tough polyurethane structure resists water rings and hot beverages',
-      'UV blocking stabilizers prevent wood darkening',
-      'Crystal clear amber-free finish',
-      'High-build gloss or satin options'
-    ],
-    benefits: [
-      'Protects premium furniture and floors from scratching',
-      'Enhances structural wood fiber aesthetics',
-      'Will not crack, peel, or yellow over time',
-      'Simple brush, roller, or spray application'
-    ],
-    applications: [
-      'Wooden Dining Tables',
-      'Hardwood Floors',
-      'Cottage Wall Panels',
-      'Yacht Interior Decking'
-    ],
-    surfacePrep: 'Sand wood with 180-grit sandpaper, progress to 320-grit. Wipe with mineral spirits to remove dust. Apply Sparco Wood Sanding Sealer before clear coat.',
-    coverage: '120-150 sq.ft per litre per coat',
-    dryingTime: 'Touch dry in 2 hours; sand/recoat after 8 hours',
-    sizes: ['500ml', '1L', '4L'],
-    colors: ['#00000000 (Clear Gloss)', '#00000001 (Clear Satin)', '#3E2723 (Teak Rosewood)', '#4E342E (Rich Walnut)'],
-    recommendedPrimer: 'Sparco Wood Sanding Sealer',
-    tdsUrl: '/downloads/TDS_Wood_Varnish.pdf',
-    sdsUrl: '/downloads/SDS_Wood_Varnish.pdf',
-    imageUrl: 'https://images.unsplash.com/photo-1538688525198-9b88f6f53126?auto=format&fit=crop&w=600&q=80',
-    pricePerLiter: 16.0
-  },
-  {
-    id: 'sparco-waterproof-seal',
-    name: 'Sparco AquaShield Hydro-Stop Membrane',
-    category: 'Waterproofing',
-    tagline: 'Impervious liquid rubber membrane protection',
-    description: 'An advanced fiber-reinforced elastomeric waterproofing coating. It dries into a thick, continuous, elastic rubber membrane that completely arrests water ingress, dampness, and roof leaks.',
-    features: [
-      'Stretches up to 400% without tearing',
-      'Synthetic fiber reinforcement for structural matrix strength',
-      'Solar reflective indexes (SRI > 105) lowers building heat',
-      'Protects concrete from carbonation and acid rain'
-    ],
-    benefits: [
-      'Dampness on ceilings is fully resolved',
-      'Reduces air conditioning costs by keeping roofs cool',
-      'Bridges cracks and moves with thermal expansions',
-      'Simple cold application - no hot asphalt needed'
-    ],
-    applications: [
-      'Flat RCC Terraces',
-      'Basement Retaining Walls',
-      'Bathroom Wet Areas',
-      'Parapet Walls'
-    ],
-    surfacePrep: 'Clean substrate thoroughly. Repair any structural honeycombs or spalls. Seal active leaks with Sparco Quick-Setting Waterplug. Priming with 30% diluted AquaShield is required.',
-    coverage: '10-12 sq.ft per litre for recommended 3-coat build',
-    dryingTime: 'Touch dry in 2 hours; 6 hours between coats',
-    sizes: ['4L', '10L', '20L'],
-    colors: ['#FFFFFF (Titanium White)', '#B0BEC5 (Cool Gray)', '#E1F5FE (Solar Light Blue)'],
-    recommendedPrimer: 'Self-priming (diluted 1:1 with water)',
-    tdsUrl: '/downloads/TDS_AquaShield.pdf',
-    sdsUrl: '/downloads/SDS_AquaShield.pdf',
-    imageUrl: 'https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=600&q=80',
-    pricePerLiter: 19.8
+    pricePerLiter: 28.0
   }
 ];
 

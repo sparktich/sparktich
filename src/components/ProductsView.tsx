@@ -83,11 +83,6 @@ export default function ProductsView({
     setTimeout(() => setDownloadSuccessMsg(''), 4000);
   };
 
-  const handleApplyQuoteRequest = (e: React.FormEvent) => {
-    e.preventDefault();
-    alert(`Thank you for requesting an enterprise quote for ${activeProduct?.name}. A Sparco industrial representative will contact you in under 4 business hours.`);
-  };
-
   // ----------------------------------------------------
   // RENDER PRODUCT DETAIL OVERLAY
   // ----------------------------------------------------
