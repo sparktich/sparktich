@@ -55,7 +55,7 @@ export default function CareersView() {
     { title: 'Global Medical Care', desc: 'Comprehensive health, vision, and dental plans covering you and your primary dependants fully.' },
     { title: 'Lab Innovation Grants', desc: 'Our polymer chemists and IT engineers get dedicated weekly research credits to prototype eco-centric concepts.' },
     { title: 'Remote-First Flexibility', desc: 'Hybrid and remote options with full home office setup allowances for corporate, sales, and IT divisions.' },
-    { title: 'Retirement Matched 401k', desc: 'Secure your long term financial goals with Sparco match contributions up to 6% of your base wage.' }
+    { title: 'Retirement Matched 401k', desc: 'Secure your long term financial goals with Sparktich match contributions up to 6% of your base wage.' }
   ];
 
   return (
@@ -65,7 +65,7 @@ export default function CareersView() {
       <section className="bg-slate-900 text-white rounded-3xl p-8 sm:p-12 relative overflow-hidden text-center max-w-5xl mx-auto">
         <div className="absolute inset-0 bg-gradient-to-r from-blue-950/40 to-[#0A3D91]/25 pointer-events-none" />
         <div className="relative z-10 space-y-4 max-w-2xl mx-auto">
-          <span className="text-xs font-bold uppercase tracking-widest text-[#42A5F5]">Join the Sparco Family</span>
+          <span className="text-xs font-bold uppercase tracking-widest text-[#42A5F5]">Join the Sparktich Family</span>
           <h1 className="text-3xl sm:text-4xl font-black tracking-tight leading-none">
             Coloring Tomorrow with Your Career
           </h1>
@@ -79,7 +79,7 @@ export default function CareersView() {
       <section className="space-y-6">
         <div className="text-center space-y-1 max-w-xl mx-auto">
           <span className="text-xs font-bold text-[#0A3D91] uppercase tracking-widest block">Employee Wellness Matrix</span>
-          <h3 className="text-xl font-black text-slate-900 tracking-tight">The Perks of Working at Sparco</h3>
+          <h3 className="text-xl font-black text-slate-900 tracking-tight">The Perks of Working at Sparktich</h3>
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-4 gap-6">

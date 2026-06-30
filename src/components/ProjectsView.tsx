@@ -34,7 +34,7 @@ export default function ProjectsView() {
           <span>Case Studies Portfolio</span>
         </span>
         <h1 className="text-3xl sm:text-4xl font-black text-slate-900 tracking-tight">
-          Sparco Completed Projects Showcase
+          Sparktich Completed Projects Showcase
         </h1>
         <p className="text-slate-650 text-sm leading-relaxed">
           See the tangible difference. Adjust the interactive slider below on our landmark projects to compare the weathered pre-coated surface with our finished state.
@@ -76,12 +76,12 @@ export default function ProjectsView() {
             {/* "After" Image (Underlay - Full width) */}
             <img 
               src={activeCase.afterImage} 
-              alt="Sparco Finished After Paint" 
+              alt="Sparktich Finished After Paint" 
               className="absolute inset-0 w-full h-full object-cover pointer-events-none"
               referrerPolicy="no-referrer"
             />
             <div className="absolute right-4 bottom-4 bg-slate-950/80 text-white text-[10px] font-bold px-3 py-1.5 rounded-md border border-slate-800 z-10 uppercase tracking-widest">
-              After: Sparco Shield System
+              After: Sparktich Shield System
             </div>
 
             {/* "Before" Image (Overlay - Clipped width) */}

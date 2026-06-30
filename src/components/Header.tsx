@@ -45,12 +45,12 @@ export default function Header({ currentView, onNavigate, onRequestQuote }: Head
             <div className="relative flex items-center justify-center w-12 h-12 bg-gradient-to-tr from-[#0A3D91] to-[#42A5F5] rounded-xl text-white shadow-md shadow-[#0A3D91]/20 group-hover:scale-105 transition-transform">
               <Paintbrush className="w-6 h-6 animate-pulse" />
               <div className="absolute -bottom-1 -right-1 w-4.5 h-4.5 bg-[#FF7A00] rounded-full border-2 border-white flex items-center justify-center text-[9px] font-bold">
-                SP
+                ST
               </div>
             </div>
             <div className="ml-3">
               <span className="text-xl font-extrabold tracking-tight text-[#0A3D91]">
-                SPARCO <span className="text-[#FF7A00]">PAINTS</span>
+                SPARKTICH <span className="text-[#FF7A00]">PAINTS</span>
               </span>
               <span className="block text-[9px] font-medium uppercase tracking-widest text-gray-400">
                 Coloring Tomorrow

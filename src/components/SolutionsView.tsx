@@ -27,7 +27,7 @@ export default function SolutionsView() {
       tagline: 'Safe, premium family living spaces',
       description: 'Custom formulations designed for premium homes, condos, and large residential high-rises. Focuses on low VOC, stain-repellent, high-washability interior finishes, and moisture/crack-bridging exterior coatings.',
       benefits: ['99.9% anti-microbial hygiene protection', 'Active stain release technology', 'Stretches with building temperature expansions', 'Backed by 10-12 year home warranties'],
-      recommendedProduct: 'Sparco Royale Luxury Emulsion'
+      recommendedProduct: 'Sparktich Royale Luxury Emulsion'
     },
     {
       id: 'commercial',
@@ -36,7 +36,7 @@ export default function SolutionsView() {
       tagline: 'High-traffic retail and office excellence',
       description: 'Engineered to withstand heavy crowd traffic, continuous mechanical scrubbing, and demanding retail corporate design styles. Offers beautiful scuff-resistant finishes that retain saturation over decades.',
       benefits: ['High scrub resistance rating (Class 1)', 'Low maintenance satin glazes', 'Fast-drying formulas for overnight paint schedules', 'Flame-retardant formulation properties'],
-      recommendedProduct: 'Sparco Acrylic Commercial Satin'
+      recommendedProduct: 'Sparktich Acrylic Commercial Satin'
     },
     {
       id: 'industrial',
@@ -45,7 +45,7 @@ export default function SolutionsView() {
       tagline: 'Aggressive impact and chemical armor',
       description: 'Two-component solvent-free epoxy systems, polyurethane coats, and chemical protection linings designed for forklift transit floors, clean pharmaceutical labs, and petrochemical plants.',
       benefits: ['Excellent forklift abrasion resistance', 'Seamless easy-clean antibacterial surfaces', 'HACCP food grade compliant', 'Resists solvent spills, oils, and strong acids'],
-      recommendedProduct: 'Sparco PolyShield Epoxy Floor System'
+      recommendedProduct: 'Sparktich PolyShield Epoxy Floor System'
     },
     {
       id: 'marine',
@@ -54,7 +54,7 @@ export default function SolutionsView() {
       tagline: 'Resisting extreme salinity and moisture',
       description: 'Advanced anti-fouling coatings and corrosion-resistant protective primers. Delivers vital moisture barrier protection for marine vessels, steel docks, offshore drilling rigs, and heavy coastal structures.',
       benefits: ['Anti-fouling properties block organic growth', 'Outstanding saltwater splash endurance', 'Cathodic protection characteristics', 'High build formulation builds extreme mil barrier thickness'],
-      recommendedProduct: 'Sparco Marine Epoxy Guard'
+      recommendedProduct: 'Sparktich Marine Epoxy Guard'
     },
     {
       id: 'agriculture',
@@ -63,7 +63,7 @@ export default function SolutionsView() {
       tagline: 'Securing grain storage and heavy machinery',
       description: 'Non-toxic protective linings and UV-locked tractor finishes. Safe for direct food/grain storage contact, while protecting raw metallic steel sheets from rust, moisture condensations, and organic acid corrosion.',
       benefits: ['Food contact certified liners', 'High UV-block prevents metal panel heat build-up', 'Tough high-flex coat resists mechanical dents', 'Simple farm spray or roller application options'],
-      recommendedProduct: 'Sparco AgroShield Polyurethane'
+      recommendedProduct: 'Sparktich AgroShield Polyurethane'
     }
   ];
 
@@ -124,7 +124,7 @@ export default function SolutionsView() {
         <div className="lg:col-span-8 bg-white p-8 rounded-2xl border border-gray-150 shadow-sm space-y-8 animate-in slide-in-from-right-4 duration-300">
           <div>
             <span className="text-[#0A3D91] text-xs font-extrabold uppercase tracking-widest block mb-2">
-              Sparco Certified Specifications
+              Sparktich Certified Specifications
             </span>
             <h2 className="text-2xl font-black text-slate-900 tracking-tight">
               {currentSol.title}

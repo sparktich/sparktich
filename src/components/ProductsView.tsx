@@ -292,7 +292,7 @@ export default function ProductsView({
         <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top_right,var(--tw-gradient-stops))] from-blue-950/40 via-transparent to-transparent pointer-events-none" />
         
         <div className="relative z-10 max-w-2xl space-y-4">
-          <span className="text-xs font-bold uppercase tracking-widest text-[#42A5F5]">Sparco Coatings Catalog</span>
+          <span className="text-xs font-bold uppercase tracking-widest text-[#42A5F5]">Sparktich Coatings Catalog</span>
           <h1 className="text-3xl sm:text-4xl font-black tracking-tight leading-none">
             Architectural, Waterproofing &amp; Heavy Industrial Finishes
           </h1>

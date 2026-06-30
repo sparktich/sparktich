@@ -52,7 +52,7 @@ app.post('/api/color-recommendation', async (req, res) => {
     try {
       const response = await ai.models.generateContent({
         model: 'gemini-3.5-flash',
-        contents: `You are an expert interior designer and color therapist for Sparco Paints. 
+        contents: `You are an expert interior designer and color therapist for Sparktich Paints. 
 Generate a professional paint color palette for a room described as: "${prompt}". 
 ${family ? `Try to skew or align the palette with the color family: "${family}".` : ''}
 
@@ -159,7 +159,7 @@ You MUST return your response as a valid JSON object matching this schema:
       vibeDescription: 'A moody, highly elegant theme designed for media rooms, master suites, or high-end executive lounges.',
       primaryColor: { hex: '#0D47A1', name: 'Deep Abyss Navy', rationale: 'Velvety dark depth that makes walls appear to recede.' },
       secondaryColor: { hex: '#880E4F', name: 'Cabernet Royale', rationale: 'Luxurious burgundy for velvet drapes and alcoves.' },
-      accentColor: { hex: '#FF7A00', name: 'Sparco Copper', rationale: 'Metallic-feeling copper highlight to catch lamplight.' },
+      accentColor: { hex: '#FF7A00', name: 'Sparktich Copper', rationale: 'Metallic-feeling copper highlight to catch lamplight.' },
       supportingNeutrals: [
         { hex: '#CFD8DC', name: 'Silver Ash', rationale: 'Refined neutral gray that balances the rich navy saturation.' },
         { hex: '#F9F6F0', name: 'Cotton Frost', rationale: 'High-contrast clean bone color for crisp door frames.' }
@@ -179,7 +179,7 @@ You MUST return your response as a valid JSON object matching this schema:
   res.json({
     ...selected,
     isLocalFallback: true,
-    message: 'Sparco Local AI recommendation engine initialized.'
+    message: 'Sparktich Local AI recommendation engine initialized.'
   });
 });
 
@@ -200,7 +200,7 @@ app.post('/api/estimator', async (req, res) => {
     try {
       const response = await ai.models.generateContent({
         model: 'gemini-3.5-flash',
-        contents: `You are a Senior Paint Application Engineer at Sparco Paints. 
+        contents: `You are a Senior Paint Application Engineer at Sparktich Paints. 
 Provide expert, structured technical painting advice for the following job:
 - Surface Area: ${sqft} sq.ft
 - Room/Project Type: ${roomType || 'General'}
@@ -223,18 +223,18 @@ Recommend precise coat requirements, primer specifications, surface preparation 
   const puttyNeeded = Math.ceil(sqft / 35); // Putty is 35 sqft/kg
 
   const adviceHtml = `
-    <h4>Sparco Paints Application Plan (${roomType || 'Standard'} Project)</h4>
+    <h4>Sparktich Paints Application Plan (${roomType || 'Standard'} Project)</h4>
     <p>For a painting area of <strong>${sqft} sq.ft</strong> with walls in <strong>${condition || 'Standard'}</strong> condition, here is your curated professional application specification:</p>
     <ul>
-      <li><strong>Recommended Paint Quantity:</strong> ~${paintNeeded} Liters of Sparco Premium Finish (assuming 2 coats for perfect saturation).</li>
-      <li><strong>Recommended Primer Base:</strong> ~${primerNeeded} Liters of Sparco Acrylic Primer (1 coat required to bind surface chalk and secure adhesion).</li>
-      <li><strong>Wall Putty Requirement:</strong> ~${puttyNeeded} kg of Sparco White Cement Putty (only for uneven patches or new plaster to fill micro-crevices).</li>
+      <li><strong>Recommended Paint Quantity:</strong> ~${paintNeeded} Liters of Sparktich Premium Finish (assuming 2 coats for perfect saturation).</li>
+      <li><strong>Recommended Primer Base:</strong> ~${primerNeeded} Liters of Sparktich Acrylic Primer (1 coat required to bind surface chalk and secure adhesion).</li>
+      <li><strong>Wall Putty Requirement:</strong> ~${puttyNeeded} kg of Sparktich White Cement Putty (only for uneven patches or new plaster to fill micro-crevices).</li>
     </ul>
     <h4>Crucial Surface Preparation Steps:</h4>
     <ol>
       <li><strong>Sanding:</strong> Scrape off peeling paint using a wire brush or paint scraper. Sand surface with 180-grit sandpaper and wipe away micro-dust.</li>
       <li><strong>Algae Treatment (If Exterior):</strong> Wash any mold or black fungus with 10% bleach solution, rinse thoroughly, and let dry for 24 hours.</li>
-      <li><strong>Priming:</strong> Apply 1 coat of Sparco primer diluted with 15% clean water. Let dry for 4-6 hours before applying the topcoat paints.</li>
+      <li><strong>Priming:</strong> Apply 1 coat of Sparktich primer diluted with 15% clean water. Let dry for 4-6 hours before applying the topcoat paints.</li>
     </ol>
   `;
 
@@ -253,7 +253,7 @@ app.post('/api/portal/login', (req, res) => {
 
   // Demo accounts
   if (portalType === 'dealer') {
-    if (username.toLowerCase().includes('dealer') && password === 'sparco123') {
+    if (username.toLowerCase().includes('dealer') && password === 'sparktich123') {
       return res.json({
         success: true,
         token: 'mock-dealer-jwt-token-xyz',
@@ -268,15 +268,15 @@ app.post('/api/portal/login', (req, res) => {
             { id: 'ORD-9844', date: '2026-05-14', total: 8900, status: 'Delivered', items: [{ productName: 'Weather Shield Protection (16L)', qty: 20, total: 8900 }] }
           ],
           inventory: [
-            { productName: 'Sparco Royale Silk Plastic Emulsion (4L)', stock: 45, minStock: 20 },
-            { productName: 'Sparco Weather Shield Protection (16L)', stock: 8, minStock: 15 },
-            { productName: 'Sparco AquaShield Elastomeric Waterproofing (16L)', stock: 12, minStock: 10 },
-            { productName: 'Sparco Acrylic Wall Putty (20kg)', stock: 60, minStock: 30 }
+            { productName: 'Sparktich Royale Silk Plastic Emulsion (4L)', stock: 45, minStock: 20 },
+            { productName: 'Sparktich Weather Shield Protection (16L)', stock: 8, minStock: 15 },
+            { productName: 'Sparktich AquaShield Elastomeric Waterproofing (16L)', stock: 12, minStock: 10 },
+            { productName: 'Sparktich Acrylic Wall Putty (20kg)', stock: 60, minStock: 30 }
           ]
         }
       });
     }
-    return res.status(401).json({ error: 'Invalid dealer credentials. Try username: "dealer@sparco.com" and password: "sparco123"' });
+    return res.status(401).json({ error: 'Invalid dealer credentials. Try username: "dealer@sparktich.com" and password: "sparktich123"' });
   } else {
     // Customer Portal Login
     if (username.toLowerCase().includes('customer') && password === 'customer123') {
@@ -287,7 +287,7 @@ app.post('/api/portal/login', (req, res) => {
           name: 'Sarah Peterson',
           email: username,
           phone: '+1 (415) 555-0822',
-          wishlist: ['sparco-royale-luxury', 'sparco-aquashield-rubber'],
+          wishlist: ['sparktich-royale-luxury', 'sparktich-aquashield-rubber'],
           savedColors: ['#0A3D91', '#F9F6F0', '#1B5E20'],
           orders: [
             { id: 'ORD-4022', date: '2026-06-12', total: 367.5, status: 'Delivered', items: [{ productName: 'Royale Silk Plastic Emulsion (4L)', qty: 4, total: 296 }, { productName: 'AquaShield Elastomeric Waterproofing (4L)', qty: 1, total: 71.5 }] }
@@ -295,7 +295,7 @@ app.post('/api/portal/login', (req, res) => {
         }
       });
     }
-    return res.status(401).json({ error: 'Invalid customer credentials. Try username: "customer@sparco.com" and password: "customer123"' });
+    return res.status(401).json({ error: 'Invalid customer credentials. Try username: "customer@sparktich.com" and password: "customer123"' });
   }
 });
 
@@ -311,7 +311,7 @@ app.post('/api/careers/apply', (req, res) => {
   // Simulating database storage
   res.json({
     success: true,
-    message: `Application for "${jobTitle}" successfully logged in Sparco Recruitment Engine.`,
+    message: `Application for "${jobTitle}" successfully logged in Sparktich Recruitment Engine.`,
     applicationId: `APP-${Math.floor(100000 + Math.random() * 900000)}`
   });
 });
@@ -335,7 +335,7 @@ async function startServer() {
   }
 
   app.listen(PORT, '0.0.0.0', () => {
-    console.log(`Sparco Paints Enterprise server running on http://0.0.0.0:${PORT}`);
+    console.log(`Sparktich Paints Enterprise server running on http://0.0.0.0:${PORT}`);
   });
 }
 

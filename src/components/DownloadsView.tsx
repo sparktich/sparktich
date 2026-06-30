@@ -19,10 +19,10 @@ export default function DownloadsView() {
   const [successMsg, setSuccessMsg] = useState('');
 
   const staticDownloads: DownloadItem[] = [
-    { name: 'Sparco Paints Corporate Brochure 2026', category: 'Brochure', size: '12.4 MB' },
+    { name: 'Sparktich Paints Corporate Brochure 2026', category: 'Brochure', size: '12.4 MB' },
     { name: 'Authorized Architectural Shade Selector Card', category: 'Brochure', size: '24.8 MB' },
-    { name: 'Sparco Eco-Impact &amp; VOC Compliance Certificate', category: 'Brochure', size: '1.2 MB' },
-    { name: 'Sparco Paints Annual Financial Report 2025', category: 'Annual Report', size: '4.7 MB' },
+    { name: 'Sparktich Eco-Impact &amp; VOC Compliance Certificate', category: 'Brochure', size: '1.2 MB' },
+    { name: 'Sparktich Paints Annual Financial Report 2025', category: 'Annual Report', size: '4.7 MB' },
   ];
 
   // Dynamic sheets from product lists
@@ -53,7 +53,7 @@ export default function DownloadsView() {
           <span>Specifications Matrix</span>
         </span>
         <h1 className="text-3xl sm:text-4xl font-black text-slate-900 tracking-tight">
-          Sparco Secure Downloads Center
+          Sparktich Secure Downloads Center
         </h1>
         <p className="text-slate-655 text-sm leading-relaxed">
           Access high-fidelity Technical Data Sheets (TDS), Safety Data Sheets (SDS), environmental VOC clearances, and physical paint swatch catalog books.

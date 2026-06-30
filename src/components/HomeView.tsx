@@ -125,7 +125,7 @@ export default function HomeView({ onNavigate, onSelectProduct, onRequestQuote }
                   The Azure Villa Living Room
                 </h4>
                 <p className="text-slate-300 text-xs mt-1">
-                  Coated exclusively in Sparco Alabaster White &amp; Symphony Sky Emulsion
+                  Coated exclusively in Sparktich Alabaster White &amp; Symphony Sky Emulsion
                 </p>
               </div>
             </div>
@@ -138,7 +138,7 @@ export default function HomeView({ onNavigate, onSelectProduct, onRequestQuote }
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center max-w-3xl mx-auto space-y-4 mb-12">
           <span className="text-[#0A3D91] text-xs font-extrabold uppercase tracking-widest block">
-            Why Architects Prefer Sparco
+            Why Architects Prefer Sparktich
           </span>
           <h2 className="text-3xl font-black text-gray-900 tracking-tight sm:text-4xl">
             Engineering Chemical Excellence in Coatings
@@ -269,7 +269,7 @@ export default function HomeView({ onNavigate, onSelectProduct, onRequestQuote }
                     {calcResult} <span className="text-lg font-normal text-slate-500">Liters</span>
                   </div>
                   <p className="text-xs text-slate-500 max-w-xs mx-auto leading-normal">
-                    Equivalent to about <strong>{Math.ceil(calcResult / 4)} standard 4-Liter buckets</strong> of Sparco Royale luxury emulsion.
+                    Equivalent to about <strong>{Math.ceil(calcResult / 4)} standard 4-Liter buckets</strong> of Sparktich Royale luxury emulsion.
                   </p>
                 </div>
               )}
@@ -284,7 +284,7 @@ export default function HomeView({ onNavigate, onSelectProduct, onRequestQuote }
         <div className="flex flex-col sm:flex-row justify-between items-start sm:items-end gap-4 mb-10">
           <div className="space-y-2">
             <span className="text-[#FF7A00] text-xs font-extrabold uppercase tracking-widest block">
-              The Sparco Lab Collection
+              The Sparktich Lab Collection
             </span>
             <h2 className="text-3xl font-black text-gray-900 tracking-tight">
               Best-Selling Protective Architectural Solutions
@@ -404,7 +404,7 @@ export default function HomeView({ onNavigate, onSelectProduct, onRequestQuote }
           <div className="relative z-10 max-w-2xl space-y-6">
             <h2 className="text-3xl sm:text-4xl font-black tracking-tight leading-tight">
               Scale Your Paint Business <br />
-              Become an Authorized Sparco Partner
+              Become an Authorized Sparktich Partner
             </h2>
             <p className="text-slate-150 text-sm sm:text-base leading-relaxed">
               Unlock exclusive trade pricing tiers, real-time inventory synchronization tools, express shipping lanes, and premium physical color catalogs. Join a fast-growing network of over 1,200 suppliers.
@@ -415,7 +415,7 @@ export default function HomeView({ onNavigate, onSelectProduct, onRequestQuote }
                 onClick={() => onNavigate('portal-dealer')}
                 className="bg-[#FF7A00] hover:bg-[#FF7A00]/90 text-white px-6 py-3 rounded-xl text-xs font-bold uppercase tracking-wider shadow-md shadow-orange-600/20 cursor-pointer"
               >
-                Become a Sparco Dealer
+                Become a Sparktich Dealer
               </button>
               
               <button

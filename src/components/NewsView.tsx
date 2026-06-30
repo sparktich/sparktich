@@ -66,7 +66,7 @@ export default function NewsView() {
           <p className="whitespace-pre-wrap">{activePost.content}</p>
           
           <div className="pt-6 border-t border-gray-50 flex justify-between items-center text-xs text-slate-400">
-            <span>Author Signature: <strong>{activePost.author}</strong>, Sparco Technical Relations</span>
+            <span>Author Signature: <strong>{activePost.author}</strong>, Sparktich Technical Relations</span>
             <div className="relative">
               {copied && (
                 <span className="absolute -top-8 right-0 bg-slate-900 text-white text-[10px] py-1 px-2.5 rounded-md animate-in fade-in slide-in-from-bottom-2 duration-200">

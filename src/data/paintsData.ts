@@ -7,11 +7,11 @@ import { Product, ColorShade, Dealer, BlogPost, ProjectCase, JobOpening } from '
 
 export const productsList: Product[] = [
   {
-    id: 'sparco-all-rounder',
-    name: 'Sparco All Rounder Matt Emulsion',
+    id: 'sparktich-all-rounder',
+    name: 'Sparktich All Rounder Matt Emulsion',
     category: 'Interior Paints',
     tagline: 'Pakistan\'s favorite multi-surface wall finish',
-    description: 'Sparco All Rounder is a premium quality, highly durable, water-based emulsion paint suitable for all interior plaster, concrete, brickwork, and gypsum wallboards. Dries to an elegant flat matt finish that hides surface imperfections beautifully while offering superb stain washability.',
+    description: 'Sparktich All Rounder is a premium quality, highly durable, water-based emulsion paint suitable for all interior plaster, concrete, brickwork, and gypsum wallboards. Dries to an elegant flat matt finish that hides surface imperfections beautifully while offering superb stain washability.',
     features: [
       'Superior coverage & opacity to hide surface defects',
       'High scrub resistance with long-lasting color retention',
@@ -31,20 +31,20 @@ export const productsList: Product[] = [
       'Commercial Offices',
       'Dining Areas'
     ],
-    surfacePrep: 'Ensure the surface is fully cured, clean, dry, and free of efflorescence. Fill cracks and plaster waves with Sparco Acrylic Wall Putty. Apply one coat of Sparco Interior Sealer before applying 2-3 coats of Sparco All Rounder.',
+    surfacePrep: 'Ensure the surface is fully cured, clean, dry, and free of efflorescence. Fill cracks and plaster waves with Sparktich Acrylic Wall Putty. Apply one coat of Sparktich Interior Sealer before applying 2-3 coats of Sparktich All Rounder.',
     coverage: '135-150 sq.ft per litre for 2 coats',
     dryingTime: 'Touch dry in 30 mins; recoat after 3-4 hours',
     sizes: ['1L', '4L', '16L'],
     colors: ['#F9F6F0 (Alabaster White)', '#F1E9D2 (Warm Cream)', '#DFD3C3 (Soft Beige)', '#E3F2FD (Sky Breeze)', '#FFF3E0 (Cream Souffle)'],
-    recommendedPrimer: 'Sparco Acrylic Wall Sealer / Primer',
+    recommendedPrimer: 'Sparktich Acrylic Wall Sealer / Primer',
     tdsUrl: '/downloads/TDS_All_Rounder.pdf',
     sdsUrl: '/downloads/SDS_All_Rounder.pdf',
     imageUrl: 'https://images.unsplash.com/photo-1589939705384-5185137a7f0f?auto=format&fit=crop&w=600&q=80',
     pricePerLiter: 12.5
   },
   {
-    id: 'sparco-weather-shield',
-    name: 'Sparco Weather Shield Protection',
+    id: 'sparktich-weather-shield',
+    name: 'Sparktich Weather Shield Protection',
     category: 'Exterior Paints',
     tagline: 'Advanced silicone-acrylic protection for extreme climates',
     description: 'Our ultimate exterior defense paint, formulated with premium cross-linking acrylic silicone polymers and UV-blocking pigments. Rebuffs extreme summer temperatures and intense heat, resisting chalking, peeling, and monsoon dampness while remaining self-cleaning against urban soot and dust.',
@@ -66,20 +66,20 @@ export const productsList: Product[] = [
       'Boundary Walls',
       'Coastal Structures'
     ],
-    surfacePrep: 'Thoroughly wash the wall to remove moss, dirt, and loose material. Seal external structural cracks with Sparco Exterior Putty. Apply 1 coat of Sparco Exterior Sealer, then apply 2-3 coats of Sparco Weather Shield.',
+    surfacePrep: 'Thoroughly wash the wall to remove moss, dirt, and loose material. Seal external structural cracks with Sparktich Exterior Putty. Apply 1 coat of Sparktich Exterior Sealer, then apply 2-3 coats of Sparktich Weather Shield.',
     coverage: '60-75 sq.ft per litre for 2 coats',
     dryingTime: 'Touch dry in 45 mins; recoat after 4-5 hours',
     sizes: ['4L', '16L'],
     colors: ['#ECEFF1 (Slate Cloud)', '#EFEBE9 (Stone Cream)', '#CFD8DC (Slate Ash)', '#FFF8E1 (Sahara Gold)'],
-    recommendedPrimer: 'Sparco Premium Exterior Primer Sealer',
+    recommendedPrimer: 'Sparktich Premium Exterior Primer Sealer',
     tdsUrl: '/downloads/TDS_Weather_Shield.pdf',
     sdsUrl: '/downloads/SDS_Weather_Shield.pdf',
     imageUrl: 'https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?auto=format&fit=crop&w=600&q=80',
     pricePerLiter: 18.0
   },
   {
-    id: 'sparco-royale-luxury',
-    name: 'Sparco Royale Silk Plastic Emulsion',
+    id: 'sparktich-royale-luxury',
+    name: 'Sparktich Royale Silk Plastic Emulsion',
     category: 'Interior Paints',
     tagline: 'Premium high-washability silk-smooth finish',
     description: 'Our premier interior topcoat that delivers a highly washable, velvet-smooth semi-sheen finish. Formulated with high-grade vinyl-acrylic resins and high-grade titanium dioxide to give maximum opacity, light reflectance, and premium elegant feel.',
@@ -101,20 +101,20 @@ export const productsList: Product[] = [
       'Hotel Guest Rooms',
       'Executive Boardrooms'
     ],
-    surfacePrep: 'Sand down plaster. Apply 1 coat of Sparco Interior Primer, fill voids using Sparco Acrylic Putty, then apply 2-3 coats of Sparco Royale Silk Emulsion.',
+    surfacePrep: 'Sand down plaster. Apply 1 coat of Sparktich Interior Primer, fill voids using Sparktich Acrylic Putty, then apply 2-3 coats of Sparktich Royale Silk Emulsion.',
     coverage: '140-160 sq.ft per litre for 2 coats',
     dryingTime: 'Touch dry in 20-30 mins; recoat after 4 hours',
     sizes: ['1L', '4L', '16L'],
     colors: ['#F9F6F0 (Alabaster White)', '#FCE4EC (Baby Cotton)', '#E0F2F1 (Mint Breeze)', '#F3E5F5 (Lilac Whisper)', '#FFF3E0 (Cream Souffle)'],
-    recommendedPrimer: 'Sparco Acrylic Interior Primer Sealer',
+    recommendedPrimer: 'Sparktich Acrylic Interior Primer Sealer',
     tdsUrl: '/downloads/TDS_Royale_Luxury.pdf',
     sdsUrl: '/downloads/SDS_Royale_Luxury.pdf',
     imageUrl: 'https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=600&q=80',
     pricePerLiter: 16.5
   },
   {
-    id: 'sparco-synthetic-enamel',
-    name: 'Sparco Super Gloss Synthetic Enamel',
+    id: 'sparktich-synthetic-enamel',
+    name: 'Sparktich Super Gloss Synthetic Enamel',
     category: 'Wood Finishes',
     tagline: 'Mirror-like high gloss protection for wood & metal',
     description: 'A premium alkyd-resin based oil paint offering exceptional weather resistance, high gloss retention, and high impact protection. It forms a tough, flexible film that adheres perfectly to interior and exterior timber, mild steel, and wrought iron structures.',
@@ -136,20 +136,20 @@ export const productsList: Product[] = [
       'Wrought Iron Railings',
       'Kitchen Cabinets & Furniture'
     ],
-    surfacePrep: 'Ensure substrate is dry and completely free of rust or grease. Apply Red Oxide Primer on iron, or Sparco Wood Sanding Sealer on wood. Apply 2 coats of Synthetic Enamel.',
+    surfacePrep: 'Ensure substrate is dry and completely free of rust or grease. Apply Red Oxide Primer on iron, or Sparktich Wood Sanding Sealer on wood. Apply 2 coats of Synthetic Enamel.',
     coverage: '110-130 sq.ft per litre per coat',
     dryingTime: 'Touch dry in 4-6 hours; hard dry in 16 hours',
     sizes: ['0.9L', '3.6L'],
     colors: ['#00000000 (Pure White Gloss)', '#3E2723 (Deep Rosewood Gloss)', '#1565C0 (Signal Royal Blue)', '#2E7D32 (Safety Forest Green)'],
-    recommendedPrimer: 'Sparco Red Oxide Primer / Wood Sanding Sealer',
+    recommendedPrimer: 'Sparktich Red Oxide Primer / Wood Sanding Sealer',
     tdsUrl: '/downloads/TDS_Synthetic_Enamel.pdf',
     sdsUrl: '/downloads/SDS_Synthetic_Enamel.pdf',
     imageUrl: 'https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=600&q=80',
     pricePerLiter: 14.5
   },
   {
-    id: 'sparco-wall-putty',
-    name: 'Sparco Acrylic Wall Putty',
+    id: 'sparktich-wall-putty',
+    name: 'Sparktich Acrylic Wall Putty',
     category: 'Interior Paints',
     tagline: 'Perfect smoothness for professional topcoat adhesion',
     description: 'A premium ready-to-use acrylic-based filler specially formulated for interior surface leveling, filling plaster cracks, joints, and pinholes. It offers outstanding binding strength, easy sandability, and provides an ultra-smooth, high-absorbency canvas for emulsions.',
@@ -171,20 +171,20 @@ export const productsList: Product[] = [
       'Repairing Minor Dents and Cracks',
       'Commercial Pre-Paint Undercoating'
     ],
-    surfacePrep: 'Clean surface of dust and grease. Apply 1 coat of Sparco Primer before Putty. Putty is applied with a trowel or putty knife in 2-3 thin cross-passes. Let dry 4 hours before sanding.',
+    surfacePrep: 'Clean surface of dust and grease. Apply 1 coat of Sparktich Primer before Putty. Putty is applied with a trowel or putty knife in 2-3 thin cross-passes. Let dry 4 hours before sanding.',
     coverage: '20-25 sq.ft per kg for a standard 2-coat build',
     dryingTime: 'Touch dry in 30 mins; ready to sand after 4 hours',
     sizes: ['5kg', '20kg'],
     colors: ['#FFFFFF (Pure White)'],
-    recommendedPrimer: 'Sparco Acrylic Wall Sealer',
+    recommendedPrimer: 'Sparktich Acrylic Wall Sealer',
     tdsUrl: '/downloads/TDS_Wall_Putty.pdf',
     sdsUrl: '/downloads/SDS_Wall_Putty.pdf',
     imageUrl: 'https://images.unsplash.com/photo-1562259949-e8e7689d7828?auto=format&fit=crop&w=600&q=80',
     pricePerLiter: 4.5
   },
   {
-    id: 'sparco-aquashield-rubber',
-    name: 'Sparco AquaShield Elastomeric Waterproofing',
+    id: 'sparktich-aquashield-rubber',
+    name: 'Sparktich AquaShield Elastomeric Waterproofing',
     category: 'Waterproofing',
     tagline: '400% stretch seamless liquid rubber waterproofing',
     description: 'A state-of-the-art synthetic rubber waterproofing coating engineered with high elastomeric acrylics. It seals flat roofs, terraces, basements, and wet room floor areas against heavy rainwater ponding and seepage, flexing with thermal shifts.',
@@ -206,7 +206,7 @@ export const productsList: Product[] = [
       'Bathroom and Kitchen Wet Floors',
       'Roof Gutters & Water Storage Basins'
     ],
-    surfacePrep: 'Remove loose mortar, grease, and gravel. Seal major cracks using Sparco PU sealant. Prime with 1 diluted coat (1 part water, 1 part paint) followed by 2 neat cross-coats.',
+    surfacePrep: 'Remove loose mortar, grease, and gravel. Seal major cracks using Sparktich PU sealant. Prime with 1 diluted coat (1 part water, 1 part paint) followed by 2 neat cross-coats.',
     coverage: '12-15 sq.ft per litre for full 3-coat build',
     dryingTime: 'Touch dry in 1.5 hours; allow 6-8 hours between coats',
     sizes: ['4L', '16L'],
@@ -218,8 +218,8 @@ export const productsList: Product[] = [
     pricePerLiter: 21.0
   },
   {
-    id: 'sparco-epoxy-floor',
-    name: 'Sparco PolyShield Industrial Floor Epoxy',
+    id: 'sparktich-epoxy-floor',
+    name: 'Sparktich PolyShield Industrial Floor Epoxy',
     category: 'Floor Coatings',
     tagline: 'High-durability solvent-free epoxy floor armor',
     description: 'A premium two-component industrial resin coating designed for heavy vehicular loading, aggressive chemical spillage, and high-wear abrasion. Provides a glossy, seamless, food-grade sanitary surface.',
@@ -241,12 +241,12 @@ export const productsList: Product[] = [
       'Chemical & Pharmaceutical Laboratories',
       'Commercial Parking Garages'
     ],
-    surfacePrep: 'Diamond-grind concrete to a profile of CSP 2-3. Concrete moisture must be < 4%. Apply Sparco Epoxy Penetrating Primer, followed by 2 coats of PolyShield.',
+    surfacePrep: 'Diamond-grind concrete to a profile of CSP 2-3. Concrete moisture must be < 4%. Apply Sparktich Epoxy Penetrating Primer, followed by 2 coats of PolyShield.',
     coverage: '75-90 sq.ft per litre for standard build',
     dryingTime: 'Light foot traffic in 24 hours; full heavy vehicular cure in 7 days',
     sizes: ['5L Kit', '20L Kit'],
     colors: ['#78909C (Industrial Slate Gray)', '#2E7D32 (Safety Forest Green)', '#1565C0 (Safety Blue)'],
-    recommendedPrimer: 'Sparco Epoxy Penetrating Primer',
+    recommendedPrimer: 'Sparktich Epoxy Penetrating Primer',
     tdsUrl: '/downloads/TDS_Epoxy_Floor.pdf',
     sdsUrl: '/downloads/SDS_Epoxy_Floor.pdf',
     imageUrl: 'https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=600&q=80',
@@ -268,7 +268,7 @@ export const colorFamiliesList: { [key: string]: ColorShade[] } = {
     { hex: '#FFFDE7', name: 'Buttermilk Mist', code: 'SP-YEL-04', family: 'Yellow' }
   ],
   Blue: [
-    { hex: '#0A3D91', name: 'Sparco Royal Blue', code: 'SP-BLU-01', family: 'Blue', isTrending: true },
+    { hex: '#0A3D91', name: 'Sparktich Royal Blue', code: 'SP-BLU-01', family: 'Blue', isTrending: true },
     { hex: '#42A5F5', name: 'Symphony Sky', code: 'SP-BLU-02', family: 'Blue' },
     { hex: '#E3F2FD', name: 'Whispering Wind', code: 'SP-BLU-03', family: 'Blue' },
     { hex: '#0D47A1', name: 'Abyss Navy', code: 'SP-BLU-04', family: 'Blue', isTrending: true }
@@ -280,7 +280,7 @@ export const colorFamiliesList: { [key: string]: ColorShade[] } = {
     { hex: '#004D40', name: 'Deep Forest Pine', code: 'SP-GRN-04', family: 'Green' }
   ],
   Orange: [
-    { hex: '#FF7A00', name: 'Sparco Accent Orange', code: 'SP-ORG-01', family: 'Orange', isTrending: true },
+    { hex: '#FF7A00', name: 'Sparktich Accent Orange', code: 'SP-ORG-01', family: 'Orange', isTrending: true },
     { hex: '#FFCC80', name: 'Peach Melba', code: 'SP-ORG-02', family: 'Orange' },
     { hex: '#E65100', name: 'Sienna Terracotta', code: 'SP-ORG-03', family: 'Orange' }
   ],
@@ -301,12 +301,12 @@ export const colorFamiliesList: { [key: string]: ColorShade[] } = {
 export const dealersList: Dealer[] = [
   {
     id: 'd1',
-    name: 'Lahore Corporate Showroom & Depot',
+    name: 'Lahore Corporate Showroom & Head Office',
     city: 'Lahore',
     state: 'Punjab',
     address: '28-Km Main Ferozepur Road, Kahna Nau, Lahore, Pakistan',
-    phone: '+92 (42) 35271811',
-    email: 'lahore.sales@sparcopaints.com',
+    phone: '+92 (42) 35950151-5',
+    email: 'info@sparktich.com',
     lat: 31.3689,
     lng: 74.3643,
     isAuthorized: true
@@ -318,7 +318,7 @@ export const dealersList: Dealer[] = [
     state: 'Sindh',
     address: 'Plot 42-C, 24th Commercial Street, DHA Phase 2, Karachi, Pakistan',
     phone: '+92 (21) 35882414',
-    email: 'karachi.sales@sparcopaints.com',
+    email: 'karachi.sales@sparktich.com',
     lat: 24.8322,
     lng: 67.0753,
     isAuthorized: true
@@ -330,7 +330,7 @@ export const dealersList: Dealer[] = [
     state: 'Islamabad Capital Territory',
     address: 'Shop 14, G-11 Markaz, Islamabad, Pakistan',
     phone: '+92 (51) 2830377',
-    email: 'islamabad@sparcopaints.com',
+    email: 'islamabad@sparktich.com',
     lat: 33.6844,
     lng: 72.9889,
     isAuthorized: true
@@ -342,20 +342,19 @@ export const dealersList: Dealer[] = [
     state: 'Punjab',
     address: 'Main Susan Road, Madina Town, Faisalabad, Pakistan',
     phone: '+92 (41) 8540422',
-    email: 'faisalabad@sparcopaints.com',
+    email: 'faisalabad@sparktich.com',
     lat: 31.4187,
     lng: 73.1188,
     isAuthorized: true
   }
 ];
-
 export const blogPostsList: BlogPost[] = [
   {
     id: 'post-1',
-    title: 'Sparco Unveils Next-Gen Cool Roof Coatings to Fight Heat Island Effects',
+    title: 'Sparktich Unveils Next-Gen Cool Roof Coatings to Fight Heat Island Effects',
     category: 'Product Launch',
     summary: 'Our engineering lab launches AquaShield SRI+, reflecting 93% of solar rays to cool interiors up to 6°C.',
-    content: 'Urban heat islands are raising municipal temperatures worldwide. Today, Sparco Paints launches its flagship green roof initiative featuring AquaShield SRI+. Engineered with hollow ceramic microspheres, the coating bounces infrared radiation away from standard concrete roofs. Corporate and commercial trials show immediate 15% drops in building cooling expenditures, contributing to municipal sustainability goals.',
+    content: 'Urban heat islands are raising municipal temperatures worldwide. Today, Sparktich Paints launches its flagship green roof initiative featuring AquaShield SRI+. Engineered with hollow ceramic microspheres, the coating bounces infrared radiation away from standard concrete roofs. Corporate and commercial trials show immediate 15% drops in building cooling expenditures, contributing to municipal sustainability goals.',
     date: 'June 18, 2026',
     imageUrl: 'https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=600&q=80',
     author: 'Dr. Evelyn Vance, Head of R&D'
@@ -365,7 +364,7 @@ export const blogPostsList: BlogPost[] = [
     title: 'The Art of Palette Matching: 2026 Color Directions for Modern Spaces',
     category: 'Blog',
     summary: 'From Royal Blues to serene Alabaster White: discover the balance of accent and structural neutral shades.',
-    content: 'Residential architecture is drifting back to organic wellness tones. In this study, our Sparco Color Lab explores the interplay of primary Royal Blue accents against warm bone neutrals like Alabaster White. We review light reflectance values (LRV) and explain how color therapy can improve work-from-home productiveness and enhance relaxation in domestic living spaces.',
+    content: 'Residential architecture is drifting back to organic wellness tones. In this study, our Sparktich Color Lab explores the interplay of primary Royal Blue accents against warm bone neutrals like Alabaster White. We review light reflectance values (LRV) and explain how color therapy can improve work-from-home productiveness and enhance relaxation in domestic living spaces.',
     date: 'May 24, 2026',
     imageUrl: 'https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=600&q=80',
     author: 'Julian Thorne, Senior Interior Architect'
@@ -374,8 +373,8 @@ export const blogPostsList: BlogPost[] = [
     id: 'post-3',
     title: 'CSR Update: Painting Dreams for 50 Community Schools with Anti-Microbial Formulations',
     category: 'CSR',
-    summary: 'Sparco volunteers paint school halls with zero-VOC antibacterial paint to support student health.',
-    content: 'Under our "Coloring Tomorrow with Innovation" corporate social responsibility pillar, Sparco Paints volunteers and paint crews completed the revitalisation of 50 local elementary schools. By utilizing our zero-VOC, antibacterial Sparco Royale emulsion, we ensure that classroom environments are bright, inviting, and highly sanitized, protecting young learners against surface pathogens.',
+    summary: 'Sparktich volunteers paint school halls with zero-VOC antibacterial paint to support student health.',
+    content: 'Under our "Coloring Tomorrow with Innovation" corporate social responsibility pillar, Sparktich Paints volunteers and paint crews completed the revitalisation of 50 local elementary schools. By utilising our zero-VOC, antibacterial Sparktich Royale emulsion, we ensure that classroom environments are bright, inviting, and highly sanitized, protecting young learners against surface pathogens.',
     date: 'April 10, 2026',
     imageUrl: 'https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=600&q=80',
     author: 'Sarah Jenkins, Corporate Relations'
@@ -387,7 +386,7 @@ export const projectCasesList: ProjectCase[] = [
     id: 'p-case-1',
     title: 'Lahore Financial District Center',
     category: 'Commercial',
-    description: 'We coated 240,000 sq.ft of facade with Sparco WeatherGuard Max, resisting aggressive urban dust, monsoon rains, and intense heat.',
+    description: 'We coated 240,000 sq.ft of facade with Sparktich WeatherGuard Max, resisting aggressive urban dust, monsoon rains, and intense heat.',
     beforeImage: 'https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=600&q=80', // Glass/concrete structure
     afterImage: 'https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?auto=format&fit=crop&w=600&q=80', // Brighter skyscraper facade
     location: 'Lahore, Pakistan',
@@ -397,7 +396,7 @@ export const projectCasesList: ProjectCase[] = [
     id: 'p-case-2',
     title: 'Clifton Beachside Premium Residency',
     category: 'Residential',
-    description: 'Applied full interior Sparco Royale luxury coatings with an anti-stain matte seal for high-wear coastal villas.',
+    description: 'Applied full interior Sparktich Royale luxury coatings with an anti-stain matte seal for high-wear coastal villas.',
     beforeImage: 'https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=600&q=80',
     afterImage: 'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=600&q=80',
     location: 'Karachi, Pakistan',

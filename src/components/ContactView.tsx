@@ -18,29 +18,29 @@ export default function ContactView() {
 
   const locations = {
     hq: {
-      name: 'Sparco Corporate Showroom & Depot',
+      name: 'Sparktich Corporate Showroom & Head Office',
       address: '28-Km Main Ferozepur Road, Kahna Nau, Lahore, Pakistan',
-      phone: '+92 (42) 35271811',
-      email: 'lahore.sales@sparcopaints.com',
-      hours: 'Mon - Sat: 9:00 AM - 6:00 PM PST',
+      phone: '+92 (42) 35950151-5',
+      email: 'info@sparktich.com',
+      hours: 'Mon - Sat: 9:00 AM - 6:00 PM PKT',
       lat: '31.3689° N',
       lng: '74.3643° E'
     },
     factory: {
       name: 'Sika Paint Industries (Pvt.) Ltd. Factory',
       address: 'Main Manufacturing Complex, 28-Km Ferozepur Road, Lahore, Pakistan',
-      phone: '+92 (42) 35271811',
-      email: 'factory.ops@sparcopaints.com',
-      hours: '24/7 Production Operations (Dispatches 8AM-8PM)',
+      phone: '+92 (42) 35950151-5',
+      email: 'sales@sparktich.com',
+      hours: 'Mon - Sat: 8:00 AM - 5:00 PM PKT',
       lat: '31.3650° N',
       lng: '74.3620° E'
     },
     karachi: {
-      name: 'Karachi Defence Paint Emporium',
+      name: 'Karachi Defence Paint Depot',
       address: 'Plot 42-C, 24th Commercial Street, DHA Phase 2, Karachi, Pakistan',
       phone: '+92 (21) 35882414',
-      email: 'karachi.sales@sparcopaints.com',
-      hours: 'Mon - Sat: 9:00 AM - 6:00 PM PST',
+      email: 'karachi.sales@sparktich.com',
+      hours: 'Mon - Sat: 9:00 AM - 6:00 PM PKT',
       lat: '24.8322° N',
       lng: '67.0753° E'
     }
@@ -67,7 +67,7 @@ export default function ContactView() {
       <section className="text-center max-w-3xl mx-auto space-y-4">
         <span className="text-[#0A3D91] text-xs font-extrabold uppercase tracking-widest bg-blue-50 border border-blue-100 px-3.5 py-1.5 rounded-full inline-flex items-center space-x-1">
           <MessageSquare className="w-3.5 h-3.5 text-[#FF7A00]" />
-          <span>Connect with Sparco</span>
+          <span>Connect with Sparktich</span>
         </span>
         <h1 className="text-3xl sm:text-4xl font-black text-slate-900 tracking-tight">
           Enterprise Contact &amp; Inquiry Matrix
@@ -169,7 +169,7 @@ export default function ContactView() {
           <div className="bg-slate-900 text-white p-5 rounded-2xl border border-slate-800 space-y-1 text-center sm:text-left">
             <span className="block text-[10px] uppercase font-extrabold text-[#FF7A00]">Corporate Central Helpline</span>
             <span className="block text-sm font-bold text-slate-200">Industrial Support &amp; Dealerships</span>
-            <span className="block text-lg font-black text-[#42A5F5] font-mono mt-1">+92 (42) 35271811</span>
+            <span className="block text-lg font-black text-[#42A5F5] font-mono mt-1">+92 (42) 35950151-5</span>
           </div>
 
         </div>
@@ -189,7 +189,7 @@ export default function ContactView() {
                 <span>Inquiry Logged successfully!</span>
               </div>
               <p className="text-xs leading-relaxed">
-                Thank you for connecting with Sparco Coatings. Your custom sheet has been logged into our central CRM database. An application engineer will reach out directly.
+                Thank you for connecting with Sparktich Coatings. Your custom sheet has been logged into our central CRM database. An application engineer will reach out directly.
               </p>
               <button
                 onClick={() => setSuccess(false)}

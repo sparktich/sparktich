@@ -41,9 +41,9 @@ export default function PortalsView({ initialMode, savedColors, wishlist, onRemo
   const [adminTab, setAdminTab] = useState<'products' | 'seo' | 'contact'>('products');
 
   // SEO manager states
-  const [seoTitle, setSeoTitle] = useState('Sparco Paints Pakistan | Premium Decorative & Industrial Coatings');
-  const [seoDesc, setSeoDesc] = useState('Official website for Sparco Paints by Sika Paint Industries (Pvt.) Ltd. Manufacturing world-class emulsions, protective polymers, and epoxy systems since 1988.');
-  const [seoKeywords, setSeoKeywords] = useState('Sparco Paints, Sika Paint Industries, Paint Pakistan, WeatherGuard, Epoxy floor, Lahore paint factory');
+  const [seoTitle, setSeoTitle] = useState('Sparktich Paints Pakistan | Premium Decorative & Industrial Coatings');
+  const [seoDesc, setSeoDesc] = useState('Official website for Sparktich Paints by Sika Paint Industries (Pvt.) Ltd. Manufacturing world-class emulsions, protective polymers, and epoxy systems since 1988.');
+  const [seoKeywords, setSeoKeywords] = useState('Sparktich Paints, Sika Paint Industries, Paint Pakistan, WeatherGuard, Epoxy floor, Lahore paint factory');
 
   // Contact inquiries state
   const [inquiries, setInquiries] = useState([
@@ -110,7 +110,7 @@ export default function PortalsView({ initialMode, savedColors, wishlist, onRemo
     if (!newProductName.trim() || isNaN(parseFloat(newProductPrice))) return;
 
     const newProd = {
-      id: `sparco-custom-${Date.now()}`,
+      id: `sparktich-custom-${Date.now()}`,
       name: newProductName,
       category: newProductCategory,
       tagline: 'Custom specification added via admin CMS',
@@ -123,7 +123,7 @@ export default function PortalsView({ initialMode, savedColors, wishlist, onRemo
       dryingTime: 'Touch dry in 30 mins',
       sizes: ['4L', '20L'],
       colors: ['#FFFFFF (Classic White)'],
-      recommendedPrimer: 'Sparco Universal Primer',
+      recommendedPrimer: 'Sparktich Universal Primer',
       tdsUrl: '/downloads/custom_tds.pdf',
       sdsUrl: '/downloads/custom_sds.pdf',
       imageUrl: 'https://images.unsplash.com/photo-1562259949-e8e7689d7828?auto=format&fit=crop&w=600&q=80',
@@ -163,7 +163,7 @@ export default function PortalsView({ initialMode, savedColors, wishlist, onRemo
             value={username}
             onChange={(e) => setUsername(e.target.value)}
             className="w-full bg-gray-50 border border-gray-200 rounded-xl px-4 py-2.5 text-xs focus:bg-white focus:outline-none"
-            placeholder="dealer@sparco.com or customer@sparco.com"
+            placeholder="dealer@sparktich.com or customer@sparktich.com"
           />
         </div>
         <div>
@@ -241,7 +241,7 @@ export default function PortalsView({ initialMode, savedColors, wishlist, onRemo
       {activePortal === 'customer' && (
         <div className="space-y-10">
           {!customerSession ? (
-            renderLoginForm('Customer Account Sign-In', 'Log in with Username: "customer@sparco.com" and Password: "customer123" to access your color library.')
+            renderLoginForm('Customer Account Sign-In', 'Log in with Username: "customer@sparktich.com" and Password: "customer123" to access your color library.')
           ) : (
             <div className="space-y-8 animate-in fade-in duration-350">
               
@@ -331,7 +331,7 @@ export default function PortalsView({ initialMode, savedColors, wishlist, onRemo
       {activePortal === 'dealer' && (
         <div className="space-y-10">
           {!dealerSession ? (
-            renderLoginForm('Sparco Trade Partner Terminal', 'Log in with Username: "dealer@sparco.com" and Password: "sparco123" to access invoice schedules and trade credit lines.')
+            renderLoginForm('Sparktich Trade Partner Terminal', 'Log in with Username: "dealer@sparktich.com" and Password: "sparktich123" to access invoice schedules and trade credit lines.')
           ) : (
             <div className="space-y-8 animate-in fade-in duration-350">
               
@@ -555,7 +555,7 @@ export default function PortalsView({ initialMode, savedColors, wishlist, onRemo
                         required
                         value={newProductName}
                         onChange={(e) => setNewProductName(e.target.value)}
-                        placeholder="e.g. Sparco Matte Clear Seal"
+                        placeholder="e.g. Sparktich Matte Clear Seal"
                         className="w-full bg-white border border-gray-200 rounded-lg p-2 text-xs focus:outline-none"
                       />
                     </div>
@@ -657,7 +657,7 @@ export default function PortalsView({ initialMode, savedColors, wishlist, onRemo
                   {/* Real Google SERP Snippet Preview */}
                   <div className="bg-gray-50 border border-gray-200 rounded-xl p-4 space-y-1">
                     <span className="text-[10px] font-bold uppercase text-slate-400 block tracking-widest mb-1">Google Search Result Mockup</span>
-                    <span className="text-xs text-slate-500 block truncate">https://sparcopaints.com</span>
+                    <span className="text-xs text-slate-500 block truncate">https://sparktich.com</span>
                     <h5 className="text-sm font-semibold text-blue-800 hover:underline leading-tight cursor-pointer">
                       {seoTitle}
                     </h5>
@@ -667,14 +667,14 @@ export default function PortalsView({ initialMode, savedColors, wishlist, onRemo
                   </div>
 
                   {/* Dynamic sitemap generator */}
-                  <div className="bg-blue-50/50 border border-blue-100 rounded-xl p-4 flex flex-col sm:flex-row justify-between items-center gap-4">
+                    <div className="bg-blue-50/50 border border-blue-100 rounded-xl p-4 flex flex-col sm:flex-row justify-between items-center gap-4">
                     <div className="space-y-0.5">
                       <span className="text-xs font-bold text-blue-950 block">Auto-Generate XML Sitemap</span>
                       <span className="text-[10px] text-blue-700 block">Re-index Home, About, Product listings, and Shade catalog pages instantly.</span>
                     </div>
                     <button
                       onClick={() => {
-                        const sitemapContent = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n  <url>\n    <loc>https://sparcopaints.com/</loc>\n    <lastmod>${new Date().toISOString().split('T')[0]}</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>1.0</priority>\n  </url>\n  <url>\n    <loc>https://sparcopaints.com/about</loc>\n    <lastmod>2026-06-30</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>0.8</priority>\n  </url>\n</urlset>`;
+                        const sitemapContent = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n  <url>\n    <loc>https://sparktich.com/</loc>\n    <lastmod>${new Date().toISOString().split('T')[0]}</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>1.0</priority>\n  </url>\n  <url>\n    <loc>https://sparktich.com/about</loc>\n    <lastmod>2026-06-30</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>0.8</priority>\n  </url>\n</urlset>`;
                         const blob = new Blob([sitemapContent], { type: 'text/xml' });
                         const link = document.createElement('a');
                         link.href = URL.createObjectURL(blob);

@@ -35,7 +35,7 @@ export default function ColorStudioView({ onSaveColor, isSavedColor }: ColorStud
     vibeDescription: 'Brings clean minimalist natural light inside with pale wood-reflective neutrals and a vibrant botanical contrast.',
     primaryColor: { hex: '#F9F6F0', name: 'Alabaster Ice', rationale: 'Fosters maximum space expansion as the core wall tone.' },
     secondaryColor: { hex: '#C8E6C9', name: 'Pale Sage Leaf', rationale: 'Applies gentle nature-inspired breathing room for window arches.' },
-    accentColor: { hex: '#FF7A00', name: 'Sparco Copper', rationale: 'A pop of bright timber glow for a statement console or shelf.' },
+    accentColor: { hex: '#FF7A00', name: 'Sparktich Copper', rationale: 'A pop of bright timber glow for a statement console or shelf.' },
     supportingNeutrals: [
       { hex: '#CFD8DC', name: 'Slate Dust', rationale: 'Binds flooring trims and window sashes together.' },
       { hex: '#ECEFF1', name: 'Cotton Mist', rationale: 'Clean horizontal ceiling wash.' }
@@ -133,7 +133,7 @@ export default function ColorStudioView({ onSaveColor, isSavedColor }: ColorStud
           <div className="bg-white p-6 rounded-2xl border border-gray-150 shadow-sm space-y-4">
             <h3 className="font-bold text-slate-900 text-sm flex items-center space-x-2">
               <Sparkles className="w-4 h-4 text-[#FF7A00]" />
-              <span>Query Sparco Color AI</span>
+              <span>Query Sparktich Color AI</span>
             </h3>
             
             <form onSubmit={fetchAIRecommendations} className="space-y-3">
@@ -703,11 +703,11 @@ export default function ColorStudioView({ onSaveColor, isSavedColor }: ColorStud
             {/* Compute variables live */}
             {(() => {
               const selectedProductInfo = {
-                interior: { name: 'Sparco Royale Luxury Emulsion', coverage: 150, price: 18.50, desc: 'Velvety interior high-sheen paint with Teflon shield.' },
-                exterior: { name: 'Sparco WeatherGuard Max', coverage: 60, price: 22.00, desc: 'Weather-proof elastomeric facade barrier.' },
-                epoxy: { name: 'Sparco PolyShield Epoxy Floor System', coverage: 90, price: 29.50, desc: 'Seamless high-impact industrial resin coating.' },
-                waterproof: { name: 'Sparco AquaShield Hydro-Stop Membrane', coverage: 11, price: 19.80, desc: 'Impervious elastomeric liquid rubber roof membrane.' }
-              }[calcProduct as 'interior' | 'exterior' | 'epoxy' | 'waterproof'] || { name: 'Sparco Paint', coverage: 120, price: 18.0, desc: 'Premium Sparco architectural coating.' };
+                interior: { name: 'Sparktich Royale Luxury Emulsion', coverage: 150, price: 18.50, desc: 'Velvety interior high-sheen paint with Teflon shield.' },
+                exterior: { name: 'Sparktich WeatherGuard Max', coverage: 60, price: 22.00, desc: 'Weather-proof elastomeric facade barrier.' },
+                epoxy: { name: 'Sparktich PolyShield Epoxy Floor System', coverage: 90, price: 29.50, desc: 'Seamless high-impact industrial resin coating.' },
+                waterproof: { name: 'Sparktich AquaShield Hydro-Stop Membrane', coverage: 11, price: 19.80, desc: 'Impervious elastomeric liquid rubber roof membrane.' }
+              }[calcProduct as 'interior' | 'exterior' | 'epoxy' | 'waterproof'] || { name: 'Sparktich Paint', coverage: 120, price: 18.0, desc: 'Premium Sparktich architectural coating.' };
 
               const perimeter = (calcWidth + calcLength) * 2;
               const wallsArea = perimeter * calcHeight;
@@ -822,7 +822,7 @@ export default function ColorStudioView({ onSaveColor, isSavedColor }: ColorStud
 
                   <div className="bg-slate-900/40 p-4 rounded-xl border border-slate-800 space-y-1.5 text-[11px] text-slate-300 leading-normal">
                     <span className="font-extrabold text-white block uppercase text-[9px] tracking-wider">🔬 Technical Lab Recommendation:</span>
-                    {calcProduct === 'interior' && <p>Apply 1 light coat of Sparco Interior Primer prior to painting. Dilute Royale Luxury Emulsion max 10% with clean water for primary coat application.</p>}
+                    {calcProduct === 'interior' && <p>Apply 1 light coat of Sparktich Interior Primer prior to painting. Dilute Royale Luxury Emulsion max 10% with clean water for primary coat application.</p>}
                     {calcProduct === 'exterior' && <p>Scrub moss and structural dust thoroughly. WeatherGuard Max must be applied over dry brickwork with 24 hours cure periods.</p>}
                     {calcProduct === 'epoxy' && <p>Epoxy systems are strictly self-priming on clean concrete profiles of CSP 2-3. Do not apply on moist concrete substrates (&gt;4%).</p>}
                     {calcProduct === 'waterproof' && <p>Apply 1st coat diluted 30% with water to saturate concrete capillaries. Apply subsequent coats full strength to build the continuous rubber membrane barrier.</p>}
@@ -842,7 +842,7 @@ export default function ColorStudioView({ onSaveColor, isSavedColor }: ColorStud
         <div className="flex flex-col sm:flex-row justify-between items-start sm:items-end gap-4 border-b border-gray-100 pb-6">
           <div className="space-y-1.5">
             <span className="text-xs font-bold uppercase text-[#FF7A00] tracking-widest block">Authorized shade matrix</span>
-            <h2 className="text-2xl font-black text-slate-900 tracking-tight">The Sparco Classic Shade Book</h2>
+            <h2 className="text-2xl font-black text-slate-900 tracking-tight">The Sparktich Classic Shade Book</h2>
           </div>
 
           {/* Color shade families tabs */}

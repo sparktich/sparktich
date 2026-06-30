@@ -35,7 +35,7 @@ export default function Footer({ onNavigate }: FooterProps) {
               </div>
               <div>
                 <span className="text-lg font-bold tracking-tight text-white">
-                  SPARCO <span className="text-[#FF7A00]">PAINTS</span>
+                  SPARKTICH <span className="text-[#FF7A00]">PAINTS</span>
                 </span>
                 <span className="block text-[8px] uppercase tracking-widest text-slate-400">
                   Innovation in Every Coat
@@ -126,7 +126,7 @@ export default function Footer({ onNavigate }: FooterProps) {
               </li>
               <li>
                 <button onClick={() => onNavigate('portal-dealer')} className="hover:text-white transition-colors text-orange-400 font-semibold flex items-center space-x-1">
-                  <span>Become a Sparco Dealer</span>
+                  <span>Become a Sparktich Dealer</span>
                   <ArrowRight className="w-3 h-3" />
                 </button>
               </li>
@@ -152,7 +152,7 @@ export default function Footer({ onNavigate }: FooterProps) {
               <div className="flex items-center space-x-2.5">
                 <Phone className="w-4 h-4 text-green-400 shrink-0" />
                 <span>
-                  <strong>Helpline:</strong> +92 (42) 35271811-13
+                  <strong>Helpline:</strong> +92 (42) 35950151-5
                 </span>
               </div>
             </div>
@@ -165,7 +165,7 @@ export default function Footer({ onNavigate }: FooterProps) {
           
           {/* Legal Claims */}
           <div className="flex flex-wrap gap-4 mb-4 md:mb-0">
-            <span>&copy; 2026 Sparco Paints Inc. All rights reserved.</span>
+            <span>&copy; 2026 Sparktich Paints Inc. All rights reserved.</span>
             <span className="hover:text-slate-400 cursor-pointer">Privacy Policy</span>
             <span className="hover:text-slate-400 cursor-pointer">Terms &amp; Conditions</span>
             <span className="hover:text-slate-400 cursor-pointer">Cookie Settings</span>
